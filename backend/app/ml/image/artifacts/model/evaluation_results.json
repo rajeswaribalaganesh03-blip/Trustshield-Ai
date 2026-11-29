@@ -1,0 +1,68 @@
+{
+    "project": "TrustShield AI",
+    "module": "profile_image_detection",
+    "evaluation_type": "independent_test_evaluation",
+    "test_samples": 1445,
+    "feature_dimension": 960,
+    "class_mapping": {
+        "0": "real_human",
+        "1": "ai_generated"
+    },
+    "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0
+    },
+    "confusion_matrix": {
+        "labels": [
+            "real_human",
+            "ai_generated"
+        ],
+        "values": [
+            [
+                750,
+                0
+            ],
+            [
+                0,
+                695
+            ]
+        ]
+    },
+    "classification_report": {
+        "real_human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 750.0
+        },
+        "ai_generated": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 695.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1445.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1445.0
+        }
+    },
+    "test_data_used_for_training": false,
+    "limitations": [
+        "Evaluation uses the selected dataset's test split.",
+        "Performance on external datasets is not established.",
+        "Dataset-specific visual shortcuts may affect results.",
+        "AI-generated image detection does not establish fraud."
+    ]
+}

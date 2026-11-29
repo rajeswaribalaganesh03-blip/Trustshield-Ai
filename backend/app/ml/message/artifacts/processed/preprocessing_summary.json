@@ -1,0 +1,13 @@
+{
+    "original_records": 5971,
+    "empty_messages_removed": 0,
+    "binary_conflicting_groups": 0,
+    "binary_conflicting_records": 0,
+    "duplicate_groups": 133,
+    "duplicate_rows_removed": 140,
+    "final_records": 5831,
+    "class_distribution": {
+        "legitimate": 4834,
+        "suspicious": 997
+    }
+}

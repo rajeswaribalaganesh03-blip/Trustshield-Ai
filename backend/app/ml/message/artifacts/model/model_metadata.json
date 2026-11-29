@@ -1,0 +1,27 @@
+{
+    "module": "message",
+    "model_name": "linear_svm",
+    "classes": [
+        "legitimate",
+        "suspicious"
+    ],
+    "positive_label": "suspicious",
+    "random_state": 42,
+    "selection_metric": "validation suspicious F1",
+    "validation_results": {
+        "logistic_regression": {
+            "accuracy": 0.9874285714285714,
+            "suspicious_precision": 0.986013986013986,
+            "suspicious_recall": 0.94,
+            "suspicious_f1": 0.962457337883959,
+            "macro_f1": 0.9774537890517943
+        },
+        "linear_svm": {
+            "accuracy": 0.9897142857142858,
+            "suspicious_precision": 0.993006993006993,
+            "suspicious_recall": 0.9466666666666667,
+            "suspicious_f1": 0.9692832764505119,
+            "macro_f1": 0.9815531001332862
+        }
+    }
+}

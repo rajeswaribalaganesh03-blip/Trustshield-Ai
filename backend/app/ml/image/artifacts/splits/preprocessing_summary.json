@@ -1,0 +1,40 @@
+{
+    "project": "TrustShield AI",
+    "module": "human_face_ai_image_detection",
+    "dataset_path": "D:\\Trustshield-Ai\\datasets\\image",
+    "total_valid_unique_images": 9630,
+    "invalid_images": 0,
+    "duplicate_images_removed": 0,
+    "image_size": 224,
+    "color_mode": "RGB",
+    "normalization": "MobileNet_V3_Large_Weights.DEFAULT",
+    "random_state": 42,
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "class_mapping": {
+        "0": "real_human",
+        "1": "ai_generated"
+    },
+    "splits": {
+        "train": {
+            "total": 6741,
+            "real_human": 3500,
+            "ai_generated": 3241
+        },
+        "validation": {
+            "total": 1444,
+            "real_human": 750,
+            "ai_generated": 694
+        },
+        "test": {
+            "total": 1445,
+            "real_human": 750,
+            "ai_generated": 695
+        }
+    },
+    "invalid_image_paths": [],
+    "duplicate_image_paths": []
+}

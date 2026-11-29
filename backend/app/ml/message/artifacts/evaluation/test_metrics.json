@@ -1,0 +1,14 @@
+{
+    "model": "linear_svm",
+    "evaluation": "independent_test",
+    "total_test_records": 875,
+    "accuracy": 0.9885714285714285,
+    "balanced_accuracy": 0.9717769519477878,
+    "suspicious_precision": 0.986013986013986,
+    "suspicious_recall": 0.9463087248322147,
+    "suspicious_f1": 0.9657534246575342,
+    "macro_f1": 0.9794473570475599,
+    "weighted_f1": 0.9884775273207541,
+    "matthews_correlation": 0.959189908868773,
+    "roc_auc": 0.9964686523563888
+}

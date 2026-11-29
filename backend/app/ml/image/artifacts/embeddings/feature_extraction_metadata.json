@@ -1,0 +1,42 @@
+{
+    "model": "mobilenet_v3_large",
+    "weights": "MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+    "device": "cpu",
+    "feature_dimension": 960,
+    "batch_size": 32,
+    "image_size": 224,
+    "normalization": "MobileNetV3 pretrained weights",
+    "class_mapping": {
+        "0": "real_human",
+        "1": "ai_generated"
+    },
+    "splits": {
+        "train": {
+            "total_images": 6741,
+            "feature_shape": [
+                6741,
+                960
+            ],
+            "real_human": 3500,
+            "ai_generated": 3241
+        },
+        "validation": {
+            "total_images": 1444,
+            "feature_shape": [
+                1444,
+                960
+            ],
+            "real_human": 750,
+            "ai_generated": 694
+        },
+        "test": {
+            "total_images": 1445,
+            "feature_shape": [
+                1445,
+                960
+            ],
+            "real_human": 750,
+            "ai_generated": 695
+        }
+    }
+}

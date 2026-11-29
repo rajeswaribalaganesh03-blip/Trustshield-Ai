@@ -1,0 +1,14 @@
+{
+    "model": "random_forest",
+    "evaluation_type": "independent_test",
+    "total_test_records": 34900,
+    "accuracy": 0.9950143266475645,
+    "balanced_accuracy": 0.9946399715960684,
+    "phishing_precision": 0.9959880320957433,
+    "phishing_recall": 0.9922097276791763,
+    "phishing_f1": 0.9940952898058911,
+    "macro_f1": 0.994890548800595,
+    "weighted_f1": 0.9950130505872865,
+    "matthews_correlation": 0.9897864775552239,
+    "phishing_roc_auc": 0.9981953137361149
+}

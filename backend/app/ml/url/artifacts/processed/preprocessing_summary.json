@@ -1,0 +1,15 @@
+{
+    "original_records": 235795,
+    "empty_urls_removed": 0,
+    "invalid_labels_removed": 0,
+    "conflicting_url_groups": 0,
+    "conflicting_records_removed": 0,
+    "duplicate_url_groups": 425,
+    "duplicate_rows_removed": 425,
+    "invalid_domains_removed": 0,
+    "final_records": 235370,
+    "class_distribution": {
+        "legitimate": 134850,
+        "phishing": 100520
+    }
+}

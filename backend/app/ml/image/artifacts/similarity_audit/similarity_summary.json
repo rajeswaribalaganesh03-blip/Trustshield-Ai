@@ -1,0 +1,30 @@
+{
+    "project": "TrustShield AI",
+    "audit": "cross_split_perceptual_similarity",
+    "method": "64-bit perceptual hash using DCT",
+    "total_hashed_images": 9630,
+    "failed_images": 0,
+    "strong_threshold": 8,
+    "review_threshold": 12,
+    "strong_similarity_candidates": 37419,
+    "review_similarity_candidates": 180896,
+    "total_similarity_candidates": 218315,
+    "split_comparisons": {
+        "train_vs_test": {
+            "total_candidates": 100473,
+            "strong_candidates": 17243,
+            "review_candidates": 83230
+        },
+        "train_vs_validation": {
+            "total_candidates": 95943,
+            "strong_candidates": 16377,
+            "review_candidates": 79566
+        },
+        "validation_vs_test": {
+            "total_candidates": 21899,
+            "strong_candidates": 3799,
+            "review_candidates": 18100
+        }
+    },
+    "note": "Perceptual similarity candidates require manual verification. A low Hamming distance does not prove duplicate leakage."
+}

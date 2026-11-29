@@ -1,0 +1,59 @@
+{
+    "project": "TrustShield AI",
+    "module": "profile_image_detection",
+    "model_name": "logistic_regression_c1.0",
+    "feature_extractor": "MobileNetV3 Large",
+    "feature_dimension": 960,
+    "class_mapping": {
+        "0": "real_human",
+        "1": "ai_generated"
+    },
+    "selection_metric": "validation_f1_score",
+    "selected_validation_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0
+    },
+    "training_samples_after_final_fit": 8185,
+    "test_data_used_during_training": false,
+    "candidate_validation_results": {
+        "logistic_regression_c0.1": {
+            "accuracy": 0.9993074792243767,
+            "precision": 1.0,
+            "recall": 0.9985590778097982,
+            "f1_score": 0.9992790194664743,
+            "roc_auc": 1.0
+        },
+        "logistic_regression_c1.0": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0
+        },
+        "random_forest": {
+            "accuracy": 0.9993074792243767,
+            "precision": 1.0,
+            "recall": 0.9985590778097982,
+            "f1_score": 0.9992790194664743,
+            "roc_auc": 1.0
+        },
+        "linear_svm_c0.1": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0
+        },
+        "linear_svm_c1.0": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0
+        }
+    },
+    "model_file": "image_classifier.joblib"
+}

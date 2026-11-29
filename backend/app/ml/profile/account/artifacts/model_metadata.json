@@ -18,8 +18,8 @@
         "#followers",
         "#follows"
     ],
-    "training_rows": 576,
-    "validation_rows": 116,
+    "training_rows": 574,
+    "validation_rows": 115,
     "random_state": 42,
     "validation_split": 0.2
 }

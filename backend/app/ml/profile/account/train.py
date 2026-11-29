@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import json
 import joblib
@@ -45,22 +44,30 @@ def main():
 
     df = load_dataset("train.csv")
 
+    print("Original dataset shape:", df.shape)
+
+    # Check exact duplicate rows
+    duplicate_count = df.duplicated().sum()
+
+    print("Exact duplicate rows found:", duplicate_count)
+
+    # Remove exact duplicate rows
+    df = df.drop_duplicates(keep="first").reset_index(drop=True)
+
+    print("Dataset shape after removing duplicates:", df.shape)
+
+    # Prepare features and target
     X, y = prepare_features(df)
 
-    print("Training dataset shape:", df.shape)
+    print("\nClass distribution after duplicate removal:")
+    print(y.value_counts().sort_index())
 
     print("\nClass distribution:")
     print(y.value_counts().sort_index())
 
     # 2. Stratified validation split
 
-    X_train, X_val, y_train, y_val = train_test_split(
-        X,
-        y,
-        test_size=0.20,
-        random_state=42,
-        stratify=y
-    )
+    X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.20, random_state=42, stratify=y)
 
     print("\nTraining records:", len(X_train))
     print("Validation records:", len(X_val))
@@ -93,10 +100,7 @@ def main():
 
     val_predictions = model.predict(X_val)
 
-    validation_results = evaluate_model(
-        y_val,
-        val_predictions
-    )
+    validation_results = evaluate_model(y_val, val_predictions)
 
     # 6. Refit final model on all labelled training data
 

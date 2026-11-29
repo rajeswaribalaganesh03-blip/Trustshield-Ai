@@ -1,0 +1,47 @@
+{
+    "module": "url_detection",
+    "model_name": "random_forest",
+    "features": [
+        "URLLength",
+        "DomainLength",
+        "IsDomainIP",
+        "TLDLength",
+        "NoOfSubDomain",
+        "HasObfuscation",
+        "NoOfObfuscatedChar",
+        "ObfuscationRatio",
+        "NoOfLettersInURL",
+        "LetterRatioInURL",
+        "NoOfDigitsInURL",
+        "DigitRatioInURL",
+        "NoOfEqualsInURL",
+        "NoOfQMarkInURL",
+        "NoOfAmpersandInURL",
+        "NoOfOtherSpecialCharsInURL",
+        "SpecialCharRatioInURL",
+        "IsHTTPS"
+    ],
+    "feature_count": 18,
+    "labels": {
+        "0": "phishing",
+        "1": "legitimate"
+    },
+    "selection_metric": "validation phishing F1",
+    "random_state": 42,
+    "validation_results": {
+        "logistic_regression": {
+            "accuracy": 0.987316327397299,
+            "phishing_precision": 0.9866551010876092,
+            "phishing_recall": 0.9835051546391752,
+            "phishing_f1": 0.9850776097528479,
+            "macro_f1": 0.9870242800118252
+        },
+        "random_forest": {
+            "accuracy": 0.9941111520058888,
+            "phishing_precision": 0.9947940999799773,
+            "phishing_recall": 0.9913535084802129,
+            "phishing_f1": 0.9930708241721634,
+            "macro_f1": 0.9939753490691459
+        }
+    }
+}
